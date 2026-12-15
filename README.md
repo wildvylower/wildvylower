@@ -38,7 +38,7 @@ Frontend Developer | UI/UX Enthusiast | Mobile Developer
 ---
 
 
-<!-- TECH STACK -->
+
 
 <div align="left">
 
