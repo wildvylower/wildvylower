@@ -47,7 +47,7 @@ Frontend Developer | UI/UX Enthusiast | Mobile Developer
 </h2>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,dart,html,css,angular,react,flutter,tailwind,supabase,firebase,figma,git,github,vscode&perline=8&size=30" />
+  <img src="https://skillicons.dev/icons?i=js,ts,dart,html,css,angular,react,flutter,tailwind,supabase,firebase,git,github&perline=8&size=30" />
 </p>
 
 
