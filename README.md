@@ -55,12 +55,32 @@ Frontend Developer | UI/UX Enthusiast | Mobile Developer
 
 ---
 
+<div align="center">
+
+<p>
+  <a href="https://github.com/wildvylower">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=wildvylower&show_icons=true&include_all_commits=true&count_private=true&bg_color=FFFFFF&title_color=917492&icon_color=DB8BBE&text_color=917492&hide_border=true"
+      height="165"
+    />
+  </a>
+  <a href="https://github.com/wildvylower">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=wildvylower&layout=compact&langs_count=6&bg_color=FFFFFF&title_color=917492&text_color=917492&hide_border=true"
+      height="165"
+    />
+  </a>
+</p>
+
+<br/>
 
 ⡞⠳⣄⣀⣠⠞⢷ ֹ۪
 
 <p>
   <i>Thanks for visiting my little corner! ♡</i>
 </p>
+
+</div>
 
 </div>
 
